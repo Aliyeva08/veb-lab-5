@@ -1,0 +1,27 @@
+div {
+  text-align: center;
+  font-weight: bold;
+}
+
+.margin {
+  border: 2px dashed gray;
+  padding: 20px;
+}
+
+.border {
+  background-color: #0f9d58; 
+  color: black;
+  padding: 20px;
+}
+
+.padding {
+  background-color: #e0e0e0; 
+  color: black;
+  padding: 20px;
+}
+
+.content {
+  border: 1px dashed gray;
+  padding: 20px;
+  background-color: #eeeeee;
+}
